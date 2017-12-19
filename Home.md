@@ -13,7 +13,7 @@ $$ Attention(Key,Value,Query)=\sum_{i=0}^{time_steps} Similarity(Query,Key_i) \c
 其中的参数Key,Value,Query要视情况而定,但总的来说有这样的要求:
 
 + Query,Value,Key的dim一致
-+ 输出的长度为time_step
++ 输出的长度为Query的time_step长度
 
 ## 相关的资料
 
