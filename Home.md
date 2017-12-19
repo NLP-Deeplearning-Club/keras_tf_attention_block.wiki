@@ -15,4 +15,14 @@ $$ Attention(Key,Value,Query)=\sum_{i=0}^{time_steps} Similarity(Query,Key_i) \c
 + Query,Value,Key的dim一致
 + 输出的长度为time_step
 
+## 相关的资料
+
++ [Attention based model for 语音识别](https://zhuanlan.zhihu.com/p/28462545)
++ [all you need is attention](https://arxiv.org/pdf/1706.03762.pdf)及[其解析](http://skyhigh233.com/blog/2017/07/21/transformer/)
++ [常见Attention Model（注意力模型）学习总结](http://blog.csdn.net/mpk_no1/article/details/72862348)
++ [self attention 总结](http://pwnote.paperweekly.site/papers/notes/148)
++ [完全图解RNN、RNN变体、Seq2Seq、Attention机制](https://zhuanlan.zhihu.com/p/28054589)
++ [attention的本质](http://www.dataguru.cn/article-12415-1.html)
+
+
 
